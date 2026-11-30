@@ -33,7 +33,7 @@ repositories:
   pgav:
     organization: pgvillage-tools
     # renovate: datasource=github-releases depName=pgvillage-tools/pgav
-    target_release: tags/v0.1.4
+    target_release: tags/v0.1.6
     asset_filter: "{{ repository }}-{{ version | replace('v', '') }}-{{ package_arch }}-unknown-linux-musl.tar.gz$"
     files:
       - src: "{{ repository }}-{{ version | replace('v', '') }}-{{ package_arch }}-unknown-linux-musl/{{ repository }}"
